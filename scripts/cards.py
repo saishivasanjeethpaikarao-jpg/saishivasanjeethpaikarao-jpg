@@ -106,7 +106,8 @@ def sticker_link(s, x, y, w, h, size, text, rot=5):
 
 
 TAGS = [("AI products", "x", "text"), ("TypeScript", "bd", "text"), ("AI agents", "lx", "text"),
-        ("LLM", "yt", "on-yt"), ("Automation", "x", "text"), ("Prompt Engineering", "bd", "text"),
+        ("LLM", "yt", "on-yt"), ("Automation", "x", "text"), ("Agentic AI", "bd", "text"),
+        ("RAG Systems", "lx", "text"), ("Backend APIs", "yt", "on-yt"), ("Voice AI", "x", "text"),
         ("Arena AI", "yt", "on-yt")]  # (label, fill, text colour): the lime tags take dark ink
 
 
