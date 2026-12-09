@@ -68,7 +68,7 @@ def render(data, P):
         vids = [link(f"https://www.youtube.com/watch?v={v['id']}", picture(f"video-{v['id']}", "32%", v["title"], True))
                 for v in data["videos"]["videos"]]
         out += ['<p align="center">', *vids, "</p>", ""]
-    out += [f'<p align="center"><sub>Design system inspired by {link("https://github.com/Shahjan00/Shahjan00", "Shahjan00")} · numbers redrawn every night by a GitHub Action · '
+    out += [f'<p align="center"><sub>Numbers redrawn every night by a GitHub Action · '
             f'{link(L["arena"]["url"], "arenaai.in")} · {link(L["portfolio"]["url"], "saishivasanjeeth.pages.dev")} · '
             f'{link(L["linkedin"]["url"], "LinkedIn")} · {link(L["github"]["url"], "GitHub")}</sub></p>', ""]
     out += [f'<p align="center"><sub>Palette: {link("https://www.instagram.com/reel/DfAAFTxIjlP/", "@uxui_shrut 2026-10-27")} · '

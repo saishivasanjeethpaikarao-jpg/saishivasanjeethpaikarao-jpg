@@ -5,7 +5,7 @@
  },
  "sources": {
   "repos": {
-   "public_repos": 21,
+   "public_repos": 22,
    "stars": 4,
    "downloads": 246,
    "repos": {
@@ -106,6 +106,13 @@
      "tag": null,
      "description": "",
      "language": "TypeScript"
+    },
+    "saishivasanjeethpaikarao-jpg": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "Python"
     },
     "StudyOS": {
      "stars": 1,

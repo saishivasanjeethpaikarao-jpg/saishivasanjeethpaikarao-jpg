@@ -381,7 +381,7 @@ def extra_apps(data, P):
             "repo": name,
             "name": name,
             "display": "DEADLINE-GUARDIAN (in progress)" if name == "DEADLINE-GUARDIAN" else name,
-            "name_phone": name,
+            "name_phone": "My Profile" if name == "saishivasanjeethpaikarao-jpg" else name,
             "url": f"https://github.com/{P['user']}/{name}",
             "language": r.get("language") or "",
             "icon": P.get("extra_icons", {}).get(name),
