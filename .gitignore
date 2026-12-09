@@ -1,0 +1,7 @@
+__pycache__/
+# Decoded binaries: fonts/icons are stored as *.b64 text in this repo (see
+# build.py _decode_b64_assets) and decoded at build time. Never commit the
+# decoded files by hand.
+scripts/fonts/*.ttf
+scripts/icons/*.png
+scripts/icons/*.jpg

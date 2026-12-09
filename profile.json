@@ -1,0 +1,194 @@
+{
+ "_about": "Hand-kept facts for the profile. Each one has its source and the date it was read beside it. Numbers that change by themselves (contributions, streaks, repos, stars, downloads) are fetched by scripts/fetch.py and never typed here.",
+ "apps": [
+  {
+   "chips": [
+    [
+     "TypeScript",
+     "bd"
+    ],
+    [
+     "React",
+     "lx"
+    ],
+    [
+     "Supabase",
+     "li"
+    ]
+   ],
+   "fact": [
+    "TypeScript + React + Supabase"
+   ],
+   "icon": "icons/arena-a.png",
+   "id": "teachboard",
+   "line": "Live whiteboard for teachers — teach from a PDF, students draw along.",
+   "name": "Teach Board",
+   "repo": "arena-teachboard",
+   "status": "live",
+   "tint": "bd",
+   "url": "https://github.com/saishivasanjeethpaikarao-jpg/arena-teachboard"
+  },
+  {
+   "chips": [
+    [
+     "TypeScript",
+     "bd"
+    ],
+    [
+     "Planner",
+     "li"
+    ],
+    [
+     "AI",
+     "x"
+    ]
+   ],
+   "fact": [
+    "tag",
+    "downloads"
+   ],
+   "icon": "icons/studyos-logo.png",
+   "id": "studyos",
+   "line": "Open-source student planner — schedule, assignments, focus, AI help.",
+   "name": "StudyOS",
+   "repo": "StudyOS",
+   "status": "open source",
+   "tint": "lx",
+   "url": "https://github.com/saishivasanjeethpaikarao-jpg/StudyOS",
+   "shot": "icons/shot-studyos.jpg"
+  },
+  {
+   "chips": [
+    [
+     "Python",
+     "li"
+    ],
+    [
+     "Apify",
+     "bd"
+    ],
+    [
+     "Exa",
+     "rd"
+    ]
+   ],
+   "fact": [
+    "1,990 posts · 40/40 tests"
+   ],
+   "icon": "icons/hengseng.png",
+   "id": "hengseng",
+   "line": "Trading-sentiment AI agent — 1,990 posts, 4,875 price bars, 40/40 tests.",
+   "name": "HengSeng Sentiment Agent",
+   "name_phone": "HengSeng Agent",
+   "repo": "hengseng-sentiment-agent",
+   "status": "open source",
+   "tint": "rd",
+   "url": "https://github.com/saishivasanjeethpaikarao-jpg/hengseng-sentiment-agent",
+   "shot": "icons/shot-hengseng.jpg"
+  },
+  {
+   "chips": [
+    [
+     "AI agents",
+     "x"
+    ],
+    [
+     "10 departments",
+     "lx"
+    ],
+    [
+     "Web",
+     "bd"
+    ]
+   ],
+   "fact": [
+    "28 agents · 10 departments"
+   ],
+   "icon": "icons/arena-logo.png",
+   "id": "office",
+   "line": "Walkable AI office — 28 agents across 10 departments, talk live.",
+   "name": "Arena AI Office",
+   "status": "live",
+   "tint": "li",
+   "url": "https://office.arenaai.in",
+   "shot": "icons/shot-office.jpg"
+  }
+ ],
+ "apps_source": "The owner's own repos and live products, read 9 Dec 2026. Order: Teach Board, StudyOS, HengSeng Sentiment Agent, Arena AI Office. Icons are the projects' real logos; screenshot bands are the projects' own images (StudyOS dashboard screenshot from its repo, Office 3D render from its og-image, HengSeng evaluation chart from its docs). Teach Board has no logo or screenshot of its own — its app shows the Arena emblem, so the card uses the Arena mark and no band.",
+ "created": {
+  "as_of": "2026-12-09",
+  "source": "GitHub API users/saishivasanjeethpaikarao-jpg, created_at (the account never changes it)",
+  "value": "2026-01-08"
+ },
+ "hero_name": [
+  "Sai Shiva",
+  "Sanjeeth Paikarao"
+ ],
+ "links": {
+  "arena": {
+   "handle": "",
+   "label": "arenaai.in",
+   "url": "https://arenaai.in"
+  },
+  "github": {
+   "handle": "saishivasanjeethpaikarao-jpg",
+   "label": "GitHub",
+   "url": "https://github.com/saishivasanjeethpaikarao-jpg"
+  },
+  "linkedin": {
+   "handle": "",
+   "label": "LinkedIn",
+   "url": "https://linkedin.com/in/sai-shiva-sanjeeth-paikarao-0534323bb"
+  },
+  "portfolio": {
+   "handle": "",
+   "label": "saishivasanjeeth.pages.dev",
+   "url": "https://saishivasanjeeth.pages.dev"
+  },
+  "source": "the owner's own profiles"
+ },
+ "location": {
+  "as_of": "2026-12-09",
+  "source": "the owner's own words",
+  "value": "Hyderabad, India"
+ },
+ "name": "Sai Shiva Sanjeeth Paikarao",
+ "short_name": "shiv",
+ "now": [
+  "Founder @ Arena AI",
+  "Internshala Student Partner · Dec 2026",
+  "Teach Board live at teach.arenaai.in"
+ ],
+ "now_source": "the owner's current work, read 9 Dec 2026",
+ "role": "first-year BTech",
+ "tagline": {
+  "as_of": "2026-12-09",
+  "source": "the owner's own words",
+  "value": "First-year BTech student building AI products, in public."
+ },
+ "user": "saishivasanjeethpaikarao-jpg",
+ "whoami_line": {
+  "as_of": "2026-12-09",
+  "source": "the owner's own words",
+  "value": "I build AI products and ship them in public."
+ },
+ "extra_icons": {
+  "ai--assistant": "icons/airis-sphere.png",
+  "building-manager-pwa": "icons/bm-icon.svg",
+  "LohZ23": "icons/lohz-logo.png",
+  "Vibe2X": "icons/vibe2x-icon.png",
+  "WindsLock": "icons/windslock-logo.png"
+ },
+ "extra_icons_source": "Real logos from each repo itself, read 9 Dec 2026: ai--assistant's airis sphere, building-manager-pwa's icon.svg, LohZ23's branding app-logo, Vibe2X's icon.png, WindsLock's logo. Every other repo has no logo in its tree and gets a drawn letter tile.",
+ "palette": {
+  "source": "@uxui_shrut (UXUI_COACH) Instagram reel, 2026-10-27, set A — 'Feel Every Moment' earbuds site",
+  "url": "https://www.instagram.com/reel/DfAAFTxIjlP/",
+  "record": "~/workspace/arena-portal/UXUI-SHRUT-PALETTES.md (61 palettes; standing rule: pick from her reels)",
+  "hex": {
+   "base": "#030407",
+   "primary": "#1558CB",
+   "accent": "#DAFF24"
+  },
+  "note": "Midnight Black + Electric Cobalt Blue + Acid Lime. No Arena violet anywhere in the build."
+ }
+}
