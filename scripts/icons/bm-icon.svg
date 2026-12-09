@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Building Manager icon">
+  <rect width="512" height="512" rx="96" fill="#1d4ed8"/>
+  <path d="M136 420V124c0-18 14-32 32-32h176c18 0 32 14 32 32v296" fill="#ffffff" opacity=".98"/>
+  <path d="M184 156h44v44h-44zm100 0h44v44h-44zM184 236h44v44h-44zm100 0h44v44h-44zM184 316h44v44h-44zm100 0h44v104h-44z" fill="#1d4ed8"/>
+  <path d="M104 420h304" stroke="#dbeafe" stroke-width="28" stroke-linecap="round"/>
+</svg>
