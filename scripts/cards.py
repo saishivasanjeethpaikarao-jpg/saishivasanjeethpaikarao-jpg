@@ -137,27 +137,6 @@ def hero_label(P, data):
     return f"Hi, I'm {P['name']}. {P['tagline']['value']}"
 
 
-# ---------------------------------------------------------------- hero
-# The hero carries no challenge progress bar (owner, 2026-11-24); the challenge shows in the whoami "now" lines.
-# The name is two lines (profile.json hero_name): the full name does not fit on one line at 58 px.
-def hero(t, data, P):
-    s = Svg(880, 260, t, hero_label(P, data))
-    s.board()
-    s.zlogo(40, 42, 104)
-    x0 = 172
-    first, second = P["hero_name"]
-    name_line_2(s, x0, 92, 164, 58, first, second)
-    tag = P["tagline"]["value"]
-    s.text(x0, 200, tag, "f500", fit_size(tag, "f500", 21, 880 - x0 - 40, 18), "muted")
-    cx = x0
-    for label, fill, tcol in TAGS:
-        cx += s.chip(cx, 216, label, fill, "f600", 15, 32, 13, 2, 9, 3, tcol) + 14
-    stext = P["links"]["arena"]["label"]
-    sw = text_width(stext, "f700", 20) + 36
-    sticker_link(s, 880 - sw - 24, 34, sw, 44, 20, stext)
-    return s
-
-
 # ---------------------------------------------------------------- badges
 def badge(t, label, handle, fill, icon=None, icon_file=None):
     """A link pill. icon is a key of brand-icons.json (a real brand mark, drawn in ink) or "play";

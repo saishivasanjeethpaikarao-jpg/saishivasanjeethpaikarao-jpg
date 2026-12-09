@@ -1,4 +1,4 @@
-<a href="https://saishivasanjeeth.pages.dev"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/hero-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/hero-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img src="assets/hero-dark.svg" width="100%" alt="Hi, I&#x27;m Sai Shiva Sanjeeth Paikarao. First-year BTech student building AI products, in public."></picture></a>
+<a href="https://saishivasanjeeth.pages.dev"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/arcade-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/arcade-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/arcade-light.svg"><img src="assets/arcade-dark.svg" width="100%" alt="Hi, I&#x27;m Sai Shiva Sanjeeth Paikarao. First-year BTech student building AI products, in public."></picture></a>
 
 <p align="center">
 <a href="https://linkedin.com/in/sai-shiva-sanjeeth-paikarao-0534323bb"><picture><source media="(prefers-color-scheme: light)" srcset="assets/badge-li-light.svg"><img src="assets/badge-li-dark.svg" height="44" alt="LinkedIn"></picture></a>
@@ -6,6 +6,12 @@
 <a href="https://saishivasanjeeth.pages.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/badge-portfolio-light.svg"><img src="assets/badge-portfolio-dark.svg" height="44" alt="saishivasanjeeth.pages.dev"></picture></a>
 <a href="https://github.com/saishivasanjeethpaikarao-jpg"><picture><source media="(prefers-color-scheme: light)" srcset="assets/badge-gh-light.svg"><img src="assets/badge-gh-dark.svg" height="44" alt="GitHub saishivasanjeethpaikarao-jpg"></picture></a>
 </p>
+
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/mission-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/mission-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mission-light.svg"><img src="assets/mission-dark.svg" width="100%" alt="Mission control: 2,023 contributions in the last year, 2-day streak, 22 repos, 4 stars"></picture>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg"><img src="assets/snake-dark.svg" width="100%" alt="The snake ate 2,023 contributions in the last year."></picture>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/skyline-light.svg"><img src="assets/skyline-dark.svg" width="100%" alt="Skyline of 2,023 contributions in 2026: one building per month, tallest Jun with 592."></picture>
 
 <picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github-light.svg"><img src="assets/github-dark.svg" width="100%" alt="On GitHub: 2,023 contributions in the last year, a 2-day current streak, since 8 Dec, longest streak 16 days, 2,023 contributions since 2026, 22 public repos, 4 stars earned, 246 downloads of my releases."></picture>
 

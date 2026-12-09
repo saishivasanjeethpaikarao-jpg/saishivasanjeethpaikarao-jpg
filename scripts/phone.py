@@ -1,44 +1,14 @@
 # Phone variants for every picture. The README gives each a <source media="(max-width: 600px)">; a phone
-# shows the README column at about 330 px. The big boards (hero, GitHub board, whoami) are 440 wide with no
+# shows the README column at about 330 px. The big boards (arcade hero, GitHub board, whoami) are 440 wide with no
 # text under 15 px. The app cards (shown at 49% of the column), the video tiles (32%) and the section labels
 # are redrawn with fewer, bigger words: the same viewBox as their desktop card, so the image widths and the
 # per-card links stay as they are.
 import os
 
 from board import FILLS, ICON_OF, ROT, counters, fills_for, icon, board_label, sticker
-from cards import (PULSE_CSS, TAGS, app_label, app_fact, challenge_view, compact_label, fit_size, hero_label,
+from cards import (PULSE_CSS, TAGS, app_label, app_fact, challenge_view, compact_label, fit_size,
                    long_date, name_line_2, sticker_link, terminal_height, whoami_label, whoami_lines, _terminal)
 from svgkit import HERE, Svg, img_b64, mix, text_width, wrap
-
-
-def hero_phone(t, data, P):
-    # The name is two lines (profile.json hero_name), stacked under the logo row: the full name does
-    # not fit beside the logo at a readable size on a 440 card.
-    tag_lines = wrap(P["tagline"]["value"], "f500", 20, 388)
-    tag_start = 232
-    chip_y0 = tag_start + 27 * len(tag_lines) + 12
-    places, cx, cy = [], 26, chip_y0
-    for lab, fill, tcol in TAGS:
-        w = text_width(lab, "f600", 15) + 26
-        if cx + w > 414:
-            cx, cy = 26, cy + 42
-        places.append((cx, cy, lab, fill, tcol))
-        cx += w + 12
-    s = Svg(440, int(cy + 32 + 28), t, hero_label(P, data))
-    s.board()
-    s.zlogo(26, 26, 76)
-    stext = P["links"]["arena"]["label"]
-    sw = text_width(stext, "f700", 17) + 28
-    sticker_link(s, 440 - sw - 14, 16, sw, 34, 17, stext)
-    first, second = P["hero_name"]
-    name_line_2(s, 26, 150, 196, 38, first, second)
-    ly = tag_start
-    for line in tag_lines:
-        s.text(26, ly, line, "f500", 20, "muted")
-        ly += 27
-    for px, py, lab, fill, tcol in places:
-        s.chip(px, py, lab, fill, "f600", 15, 32, 13, 2, 9, 3, tcol)
-    return s
 
 
 def whoami_phone(t, data, P):

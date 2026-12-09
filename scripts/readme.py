@@ -6,12 +6,13 @@
 from datetime import date
 from html import escape
 
+import arcade, mission, snake, skyline
 from board import board_label
-from cards import app_fact, app_label, compact, compact_label, extra_apps, fmt, hero_label, whoami_label
+from cards import app_fact, app_label, compact, compact_label, extra_apps, fmt, whoami_label
 from graphs import graph_titles, last_days, title_of, total_of
 
 
-PHONE = ("hero", "github", "whoami")      # every picture that has a phone variant is called with phone=True
+PHONE = ("arcade", "mission", "github", "whoami")      # every picture that has a phone variant is called with phone=True
 
 
 def line_title(data, today):
@@ -35,13 +36,16 @@ def link(url, inner):
 
 def render(data, P):
     L = P["links"]
-    out = [link(L["portfolio"]["url"], picture("hero", "100%", hero_label(P, data), "hero" in PHONE)), ""]
+    out = [link(L["portfolio"]["url"], picture("arcade", "100%", arcade.arcade_label(data, P), "arcade" in PHONE)), ""]
     badges = []
     # order: LinkedIn, arenaai.in, portfolio, GitHub — the portfolio link sits right after arenaai.in
     for key, name in (("linkedin", "li"), ("arena", "arena"), ("portfolio", "portfolio"), ("github", "gh")):
         alt = f"{L[key]['label']} {L[key]['handle']}".strip()
         badges.append(link(L[key]["url"], picture(f"badge-{name}", "h44", alt)))
     out += ['<p align="center">', *badges, "</p>", ""]
+    out += [picture("mission", "100%", mission.mission_label(data, P), "mission" in PHONE), ""]
+    out += [picture("snake", "100%", snake.snake_label(data, P)), ""]
+    out += [picture("skyline", "100%", skyline.skyline_label(data, P)), ""]
     out += [picture("github", "100%", board_label(data), "github" in PHONE), ""]
     for key, summary, total, title in graph_titles(data, date.fromisoformat(data["today"])):
         pic = picture(f"graph-{key}", "100%", title, True)

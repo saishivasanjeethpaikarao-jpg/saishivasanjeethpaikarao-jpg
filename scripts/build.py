@@ -33,7 +33,7 @@ def _decode_b64_assets():
 
 _decode_b64_assets()
 
-import board, cards, fetch, graphs, phone, readme
+import arcade, board, cards, fetch, graphs, mission, phone, readme, skyline, snake
 from svgkit import HERE as SCRIPTS
 
 ROOT = os.path.dirname(SCRIPTS)
@@ -51,10 +51,12 @@ def load_json(path, default=None):
 def make_assets(data, P):
     """name -> Svg for every image the README uses."""
     out = {}
+    out.update(arcade.arcade_assets(data, P))
+    out.update(mission.mission_assets(data, P))
+    out.update(snake.snake_assets(data, P))
+    out.update(skyline.skyline_assets(data, P))
     extras = cards.extra_apps(data, P)
     for t in THEMES:
-        out[f"hero-{t}.svg"] = cards.hero(t, data, P)
-        out[f"hero-phone-{t}.svg"] = phone.hero_phone(t, data, P)
         out[f"github-{t}.svg"] = board.github_board(t, data)
         out[f"github-phone-{t}.svg"] = phone.github_board_phone(t, data)
         out.update(graphs.make_graphs(t, data, date.fromisoformat(data["today"]))[0])
