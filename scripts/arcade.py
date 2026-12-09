@@ -7,8 +7,11 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from svgkit import Svg, text_width, wrap
+from svgkit import Svg, img_b64, text_width, wrap
 from cards import TAGS, fit_size, hero_label, name_line_2, sticker_link
+
+_HERE = os.path.dirname(os.path.abspath(__file__))
+_AVATAR = os.path.join(_HERE, "icons", "avatar-shiv.jpg")
 
 
 def _fmt(n):
@@ -138,13 +141,22 @@ def _arcade_desktop(t, data, P):
         tsize -= 1
         tag_lines = wrap(tag, "f500", tsize, 520)
     chips_y = max(288, 240 + 26 * len(tag_lines) + 12)
-    H = max(344, chips_y + 32 + 14, 108 + term_h + 13)
+    # chips wrap to a second row when the row would run into the terminal
+    # (left column ends at 560; the terminal starts at x=584)
+    places, cx, cy = [], 40, chips_y
+    for lab, fill, tcol in TAGS:
+        w = text_width(lab, "f600", 15) + 26
+        if cx + w > 560:
+            cx, cy = 40, cy + 42
+        places.append((cx, cy, lab, fill, tcol))
+        cx += w + 12
+    H = max(344, cy + 32 + 14, 108 + term_h + 13)
     s = Svg(W, H, t, hero_label(P, data))
     s.board()
     s.css.append(ARCADE_CSS)
-    # pulsing S logo (top-left)
+    # pulsing avatar (the owner's own cartoon avatar, clipped to a circle)
     s.add('<g class="logo-pulse">')
-    s.zlogo(32, 26, 64)
+    s.image(32, 26, 64, 64, img_b64(_AVATAR), r=32)
     s.add("</g>")
     # blinking neon PRESS START + live score line (go-ink, not go: light-theme
     # go #2fbf71 on #eef3ff is 2.14:1; go-ink #1d814b passes, dark is unchanged)
@@ -167,9 +179,8 @@ def _arcade_desktop(t, data, P):
     for line in tag_lines:
         s.text(40, ly, line, "f500", tsize, "muted")
         ly += 26
-    cx = 40
-    for label, fill, tcol in TAGS:
-        cx += s.chip(cx, chips_y, label, fill, "f600", 15, 32, 13, 2, 9, 3, tcol) + 14
+    for px, py, lab, fill, tcol in places:
+        s.chip(px, py, lab, fill, "f600", 15, 32, 13, 2, 9, 3, tcol)
     _arcade_terminal(s, 584, 108, 272, P, 13, 21)
     return s
 
@@ -180,7 +191,7 @@ def _arcade_phone(t, data, P):
     s.board()
     s.css.append(ARCADE_CSS)
     s.add('<g class="logo-pulse">')
-    s.zlogo(24, 22, 56)
+    s.image(24, 22, 56, 56, img_b64(_AVATAR), r=28)
     s.add("</g>")
     s.text(92, 52, "PRESS START", "m500", 14, "go-ink", cls="neon")
     _rocket(s, 204, 26, u=3)

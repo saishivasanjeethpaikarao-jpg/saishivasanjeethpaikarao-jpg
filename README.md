@@ -1,4 +1,4 @@
-<a href="https://saishivasanjeeth.pages.dev"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/arcade-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/arcade-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/arcade-light.svg"><img src="assets/arcade-dark.svg" width="100%" alt="Hi, I&#x27;m Sai Shiva Sanjeeth Paikarao. First-year BTech student building AI products, in public."></picture></a>
+<a href="https://saishivasanjeeth.pages.dev"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/arcade-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/arcade-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/arcade-light.svg"><img src="assets/arcade-dark.svg" width="100%" alt="Hi, I&#x27;m Sai Shiva Sanjeeth Paikarao. Building AI products, in public."></picture></a>
 
 <p align="center">
 <a href="https://linkedin.com/in/sai-shiva-sanjeeth-paikarao-0534323bb"><picture><source media="(prefers-color-scheme: light)" srcset="assets/badge-li-light.svg"><img src="assets/badge-li-dark.svg" height="44" alt="LinkedIn"></picture></a>
@@ -7,31 +7,31 @@
 <a href="https://github.com/saishivasanjeethpaikarao-jpg"><picture><source media="(prefers-color-scheme: light)" srcset="assets/badge-gh-light.svg"><img src="assets/badge-gh-dark.svg" height="44" alt="GitHub saishivasanjeethpaikarao-jpg"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/mission-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/mission-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mission-light.svg"><img src="assets/mission-dark.svg" width="100%" alt="Mission control: 2,023 contributions in the last year, 2-day streak, 22 repos, 4 stars"></picture>
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/mission-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/mission-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mission-light.svg"><img src="assets/mission-dark.svg" width="100%" alt="Mission control: 2,024 contributions in the last year, 2-day streak, 22 repos, 4 stars"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg"><img src="assets/snake-dark.svg" width="100%" alt="The snake ate 2,023 contributions in the last year."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg"><img src="assets/snake-dark.svg" width="100%" alt="The snake ate 2,024 contributions in the last year."></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/skyline-light.svg"><img src="assets/skyline-dark.svg" width="100%" alt="Skyline of 2,023 contributions in 2026: one building per month, tallest Jun with 592."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/skyline-light.svg"><img src="assets/skyline-dark.svg" width="100%" alt="Skyline of 2,024 contributions in 2026: one building per month, tallest Jun with 592."></picture>
 
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github-light.svg"><img src="assets/github-dark.svg" width="100%" alt="On GitHub: 2,023 contributions in the last year, a 2-day current streak, since 8 Dec, longest streak 16 days, 2,023 contributions since 2026, 22 public repos, 4 stars earned, 246 downloads of my releases."></picture>
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github-light.svg"><img src="assets/github-dark.svg" width="100%" alt="On GitHub: 2,024 contributions in the last year, a 2-day current streak, since 8 Dec, longest streak 16 days, 2,024 contributions since 2026, 22 public repos, 4 stars earned, 246 downloads of my releases."></picture>
 
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-6m-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-6m-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-6m-light.svg"><img src="assets/graph-6m-dark.svg" width="100%" alt="833 contributions in the last 6 months"></picture>
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-6m-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-6m-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-6m-light.svg"><img src="assets/graph-6m-dark.svg" width="100%" alt="834 contributions in the last 6 months"></picture>
 
-<details><summary>Last 12 months: 2,023 contributions</summary>
+<details><summary>Last 12 months: 2,024 contributions</summary>
 
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-12m-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-12m-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-12m-light.svg"><img src="assets/graph-12m-dark.svg" width="100%" alt="2,023 contributions in the last 12 months"></picture>
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-12m-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-12m-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-12m-light.svg"><img src="assets/graph-12m-dark.svg" width="100%" alt="2,024 contributions in the last 12 months"></picture>
 
 </details>
 
-<details><summary>2026: 2,023 contributions</summary>
+<details><summary>2026: 2,024 contributions</summary>
 
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-2026-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-2026-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-2026-light.svg"><img src="assets/graph-2026-dark.svg" width="100%" alt="2,023 contributions in 2026"></picture>
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-2026-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-2026-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-2026-light.svg"><img src="assets/graph-2026-dark.svg" width="100%" alt="2,024 contributions in 2026"></picture>
 
 </details>
 
 <picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/line-30d-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/line-30d-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/line-30d-light.svg"><img src="assets/line-30d-dark.svg" width="100%" alt="404 contributions in the last 30 days"></picture>
 
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/whoami-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/whoami-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/whoami-light.svg"><img src="assets/whoami-dark.svg" width="100%" alt="whoami: sai shiva sanjeeth paikarao, first-year BTech, Hyderabad, India. I build AI products and ship them in public. Now: Founder @ Arena AI. Internshala Student Partner · Dec 2026. Teach Board live at teach.arenaai.in."></picture>
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/whoami-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/whoami-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/whoami-light.svg"><img src="assets/whoami-dark.svg" width="100%" alt="whoami: sai shiva sanjeeth paikarao, BTech student, Hyderabad, India. I build AI products and ship them in public. Now: Founder @ Arena AI. Internshala Student Partner · Dec 2026. Teach Board live at teach.arenaai.in."></picture>
 
 <picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/label-ship-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/label-ship-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/label-ship-light.svg"><img src="assets/label-ship-dark.svg" width="100%" alt="What I ship"></picture>
 
