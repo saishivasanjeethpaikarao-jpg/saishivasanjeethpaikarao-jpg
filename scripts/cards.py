@@ -345,6 +345,8 @@ def app(t, a, data, P):
 
 # ---------------------------------------------------------------- compact project cards
 FLAGSHIP_REPOS = {"arena-teachboard", "StudyOS", "hengseng-sentiment-agent"}
+# Repos kept public but hidden from "What I ship" by the owner's standing rule.
+HIDDEN_REPOS = {"DEADLINE-GUARDIAN"}  # stays off the profile until it is done properly
 COMPACT_TINTS = ["bd", "lx", "li", "rd", "x"]
 
 
@@ -353,7 +355,7 @@ def extra_apps(data, P):
     Description, language, stars, tag and downloads come from the fetched repo data, never typed."""
     repos = data["repos"]["repos"]
     out = []
-    names = sorted((n for n in repos if n not in FLAGSHIP_REPOS),
+    names = sorted((n for n in repos if n not in FLAGSHIP_REPOS and n not in HIDDEN_REPOS),
                    key=lambda n: (-repos[n].get("stars", 0), n.lower()))
     for k, name in enumerate(names):
         r = repos[name]
@@ -361,7 +363,7 @@ def extra_apps(data, P):
             "id": name,
             "repo": name,
             "name": name,
-            "display": "DEADLINE-GUARDIAN (in progress)" if name == "DEADLINE-GUARDIAN" else name,
+            "display": name,
             "name_phone": "My Profile" if name == "saishivasanjeethpaikarao-jpg" else name,
             "url": f"https://github.com/{P['user']}/{name}",
             "language": r.get("language") or "",
@@ -458,3 +460,4 @@ def video(t, v):
         ly += 23
     s.text(x + 12, y + h - 16, f"{long_date(v['date'])}  ·  YouTube", "m400", 13, "muted")
     return s
+
