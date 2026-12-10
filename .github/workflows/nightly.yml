@@ -24,6 +24,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Full history: the commit step rebases the refresh commit onto
+          # main, which needs more than the default shallow checkout.
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -47,6 +51,10 @@ jobs:
             echo "nothing changed"
           else
             git commit -m "chore: nightly profile refresh"
+            # Main may have moved while the build ran (another push landing
+            # in between) — rebase the refresh commit onto it instead of
+            # failing the push as non-fast-forward.
+            git pull --rebase origin main
             git push
           fi
       - name: Fail the run when the build failed
