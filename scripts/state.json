@@ -5,9 +5,9 @@
  },
  "sources": {
   "repos": {
-   "public_repos": 22,
+   "public_repos": 19,
    "stars": 4,
-   "downloads": 246,
+   "downloads": 249,
    "repos": {
     "ai--assistant": {
      "stars": 1,
@@ -30,20 +30,6 @@
      "description": "",
      "language": "HTML"
     },
-    "areenaai.in-up": {
-     "stars": 0,
-     "downloads": 0,
-     "tag": null,
-     "description": "",
-     "language": "HTML"
-    },
-    "arena-redesign": {
-     "stars": 0,
-     "downloads": 0,
-     "tag": null,
-     "description": "Premium redesign preview for arenaai.in",
-     "language": "HTML"
-    },
     "arena-teachboard": {
      "stars": 0,
      "downloads": 0,
@@ -58,13 +44,6 @@
      "description": "Mobile-first Building Manager / Rent Manager PWA with Supabase auth",
      "language": "JavaScript"
     },
-    "CODSOFT": {
-     "stars": 0,
-     "downloads": 0,
-     "tag": null,
-     "description": "CodSoft Web Development Internship tasks (Nov 2026 batch)",
-     "language": ""
-    },
     "DEADLINE-GUARDIAN": {
      "stars": 0,
      "downloads": 0,
@@ -72,19 +51,19 @@
      "description": "Your AI-powered last-minute life saver DEADLINE GUARDIAN Speak your task. AI plans everything. Never miss a deadline.",
      "language": "TypeScript"
     },
+    "field-notes-ecosystem": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "",
+     "language": "Rust"
+    },
     "fit2x-kotlin": {
      "stars": 0,
-     "downloads": 21,
-     "tag": "apk-26",
+     "downloads": 30,
+     "tag": "apk-27",
      "description": "FIT2X Native - Proper native Kotlin Android app with Jetpack Compose",
      "language": "Kotlin"
-    },
-    "fit2x-native": {
-     "stars": 0,
-     "downloads": 6,
-     "tag": "apk-11",
-     "description": "FIT2X native Android app with Health Connect step tracking",
-     "language": "HTML"
     },
     "hengseng-sentiment-agent": {
      "stars": 0,
