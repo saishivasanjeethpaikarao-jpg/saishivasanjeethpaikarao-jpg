@@ -7,29 +7,29 @@
 <a href="https://github.com/saishivasanjeethpaikarao-jpg"><picture><source media="(prefers-color-scheme: light)" srcset="assets/badge-gh-light.svg"><img src="assets/badge-gh-dark.svg" height="44" alt="GitHub saishivasanjeethpaikarao-jpg"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/mission-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/mission-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mission-light.svg"><img src="assets/mission-dark.svg" width="100%" alt="Mission control: 2,210 contributions in the last year, 9-day streak, 22 repos, 4 stars"></picture>
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/mission-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/mission-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mission-light.svg"><img src="assets/mission-dark.svg" width="100%" alt="Mission control: 2,216 contributions in the last year, 10-day streak, 22 repos, 4 stars"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg"><img src="assets/snake-dark.svg" width="100%" alt="The snake ate 2,210 contributions in the last year."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg"><img src="assets/snake-dark.svg" width="100%" alt="The snake ate 2,216 contributions in the last year."></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/skyline-light.svg"><img src="assets/skyline-dark.svg" width="100%" alt="Skyline of 2,210 contributions in 2026: one building per month, tallest Jun with 592."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/skyline-light.svg"><img src="assets/skyline-dark.svg" width="100%" alt="Skyline of 2,216 contributions in 2026: one building per month, tallest Jun with 592."></picture>
 
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github-light.svg"><img src="assets/github-dark.svg" width="100%" alt="On GitHub: 2,210 contributions in the last year, a 9-day current streak, since 8 Dec, longest streak 16 days, 2,210 contributions since 2026, 22 public repos, 4 stars earned, 340 downloads of my releases."></picture>
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github-light.svg"><img src="assets/github-dark.svg" width="100%" alt="On GitHub: 2,216 contributions in the last year, a 10-day current streak, since 8 Dec, longest streak 16 days, 2,216 contributions since 2026, 22 public repos, 4 stars earned, 342 downloads of my releases."></picture>
 
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-6m-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-6m-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-6m-light.svg"><img src="assets/graph-6m-dark.svg" width="100%" alt="1,020 contributions in the last 6 months"></picture>
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-6m-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-6m-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-6m-light.svg"><img src="assets/graph-6m-dark.svg" width="100%" alt="1,026 contributions in the last 6 months"></picture>
 
-<details><summary>Last 12 months: 2,210 contributions</summary>
+<details><summary>Last 12 months: 2,216 contributions</summary>
 
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-12m-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-12m-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-12m-light.svg"><img src="assets/graph-12m-dark.svg" width="100%" alt="2,210 contributions in the last 12 months"></picture>
-
-</details>
-
-<details><summary>2026: 2,210 contributions</summary>
-
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-2026-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-2026-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-2026-light.svg"><img src="assets/graph-2026-dark.svg" width="100%" alt="2,210 contributions in 2026"></picture>
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-12m-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-12m-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-12m-light.svg"><img src="assets/graph-12m-dark.svg" width="100%" alt="2,216 contributions in the last 12 months"></picture>
 
 </details>
 
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/line-30d-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/line-30d-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/line-30d-light.svg"><img src="assets/line-30d-dark.svg" width="100%" alt="272 contributions in the last 30 days"></picture>
+<details><summary>2026: 2,216 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-2026-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-2026-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-2026-light.svg"><img src="assets/graph-2026-dark.svg" width="100%" alt="2,216 contributions in 2026"></picture>
+
+</details>
+
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/line-30d-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/line-30d-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/line-30d-light.svg"><img src="assets/line-30d-dark.svg" width="100%" alt="300 contributions in the last 30 days"></picture>
 
 <picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/whoami-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/whoami-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/whoami-light.svg"><img src="assets/whoami-dark.svg" width="100%" alt="whoami: sai shiva sanjeeth paikarao, BTech student, Hyderabad, India. I build AI products and ship them in public. Now: Founder @ Arena AI. Internshala Student Partner · Dec 2026. Teach Board live at teach.arenaai.in."></picture>
 
@@ -37,7 +37,7 @@
 
 <p align="center">
 <a href="https://github.com/saishivasanjeethpaikarao-jpg/arena-teachboard"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/app-teachboard-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/app-teachboard-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/app-teachboard-light.svg"><img src="assets/app-teachboard-dark.svg" width="49%" alt="Teach Board: Live whiteboard for teachers — teach from a PDF, students draw along. Live, TypeScript + React + Supabase."></picture></a>
-<a href="https://github.com/saishivasanjeethpaikarao-jpg/StudyOS"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/app-studyos-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/app-studyos-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/app-studyos-light.svg"><img src="assets/app-studyos-dark.svg" width="49%" alt="StudyOS: Open-source student planner — schedule, assignments, focus, AI help. Open source, v1.2.0, 58 downloads."></picture></a>
+<a href="https://github.com/saishivasanjeethpaikarao-jpg/StudyOS"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/app-studyos-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/app-studyos-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/app-studyos-light.svg"><img src="assets/app-studyos-dark.svg" width="49%" alt="StudyOS: Open-source student planner — schedule, assignments, focus, AI help. Open source, v1.2.0, 60 downloads."></picture></a>
 <a href="https://github.com/saishivasanjeethpaikarao-jpg/hengseng-sentiment-agent"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/app-hengseng-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/app-hengseng-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/app-hengseng-light.svg"><img src="assets/app-hengseng-dark.svg" width="49%" alt="HengSeng Sentiment Agent: Trading-sentiment AI agent — 1,990 posts, 4,875 price bars, 40/40 tests. Open source, 1,990 posts · 40/40 tests."></picture></a>
 <a href="https://office.arenaai.in"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/app-office-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/app-office-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/app-office-light.svg"><img src="assets/app-office-dark.svg" width="49%" alt="Arena AI Office: Walkable AI office — 28 agents across 10 departments, talk live. Live, 28 agents · 10 departments."></picture></a>
 </p>
