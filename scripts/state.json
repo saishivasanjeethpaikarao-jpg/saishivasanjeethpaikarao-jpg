@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-23",
+ "fetched": "2026-12-24",
  "good": {
-  "repos": "2026-12-23"
+  "repos": "2026-12-24"
  },
  "sources": {
   "repos": {
-   "public_repos": 22,
+   "public_repos": 28,
    "stars": 4,
-   "downloads": 574,
+   "downloads": 573,
    "repos": {
     "ai--assistant": {
      "stars": 1,
@@ -44,6 +44,20 @@
      "description": "Mobile-first Building Manager / Rent Manager PWA with Supabase auth",
      "language": "JavaScript"
     },
+    "christmas-tree-reel": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Christmas tree of sentences - a creative coding reel (by Arpita Tech AI, deployed copy)",
+     "language": "HTML"
+    },
+    "code-sakura-reel": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Code Sakura - a 3D cherry-blossom tree that grows out of code (by Arpita Tech AI, deployed copy)",
+     "language": "HTML"
+    },
     "DEADLINE-GUARDIAN": {
      "stars": 0,
      "downloads": 0,
@@ -72,6 +86,13 @@
      "description": "HKEX and KRX sentiment-to-price internship assignment starter",
      "language": "Python"
     },
+    "her-garden-reel": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Her Garden - a 20s 3D reel made entirely with code (by Arpita Tech AI, deployed copy)",
+     "language": "HTML"
+    },
     "jee-mock-test": {
      "stars": 0,
      "downloads": 0,
@@ -85,6 +106,13 @@
      "tag": null,
      "description": "",
      "language": "TypeScript"
+    },
+    "love-words-flower-reel": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "The language of love - a cinematic 3D typographic flower (by Arpita Tech AI, deployed copy)",
+     "language": "HTML"
     },
     "parallax": {
      "stars": 0,
@@ -100,12 +128,26 @@
      "description": "",
      "language": "JavaScript"
     },
+    "rose-bouquet-reel": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Rose Bouquet - 36 red roses made of ~460,000 particles (by Arpita Tech AI, deployed copy)",
+     "language": "HTML"
+    },
     "saishivasanjeethpaikarao-jpg": {
      "stars": 0,
      "downloads": 0,
      "tag": null,
      "description": "",
      "language": "Python"
+    },
+    "sorry-portrait-reel": {
+     "stars": 0,
+     "downloads": 0,
+     "tag": null,
+     "description": "Sorry portrait - a portrait written only with 'sorry' in many languages (by Arpita Tech AI, deployed copy)",
+     "language": "HTML"
     },
     "StudyOS": {
      "stars": 1,
@@ -144,7 +186,7 @@
     },
     "Vibe2X": {
      "stars": 1,
-     "downloads": 205,
+     "downloads": 204,
      "tag": null,
      "description": "Vibe²X Find your vibe. Play it your way.",
      "language": "TypeScript"
