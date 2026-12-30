@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-29",
+ "fetched": "2026-12-30",
  "good": {
-  "repos": "2026-12-29"
+  "repos": "2026-12-30"
  },
  "sources": {
   "repos": {
@@ -146,7 +146,7 @@
      "stars": 0,
      "downloads": 0,
      "tag": null,
-     "description": "Turn a photo of a study page into short teaching reels and a quiz, using Gemma 4.",
+     "description": "Turn a photo/files of a study page into short teaching reels with a quiz and also live explanation , using Gemma 4.",
      "language": "JavaScript"
     },
     "sorry-portrait-reel": {
