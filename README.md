@@ -7,29 +7,35 @@
 <a href="https://github.com/saishivasanjeethpaikarao-jpg"><picture><source media="(prefers-color-scheme: light)" srcset="assets/badge-gh-light.svg"><img src="assets/badge-gh-dark.svg" height="44" alt="GitHub saishivasanjeethpaikarao-jpg"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/mission-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/mission-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mission-light.svg"><img src="assets/mission-dark.svg" width="100%" alt="Mission control: 2,446 contributions in the last year, 23-day streak, 30 repos, 4 stars"></picture>
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/mission-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/mission-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mission-light.svg"><img src="assets/mission-dark.svg" width="100%" alt="Mission control: 2,476 contributions in the last year, 25-day streak, 31 repos, 4 stars"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg"><img src="assets/snake-dark.svg" width="100%" alt="The snake ate 2,446 contributions in the last year."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg"><img src="assets/snake-dark.svg" width="100%" alt="The snake ate 2,476 contributions in the last year."></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/skyline-light.svg"><img src="assets/skyline-dark.svg" width="100%" alt="Skyline of 2,446 contributions in 2026: one building per month, tallest Jun with 592."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/skyline-light.svg"><img src="assets/skyline-dark.svg" width="100%" alt="Skyline of 29 contributions in 2027: one building per month, tallest Jan with 29."></picture>
 
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github-light.svg"><img src="assets/github-dark.svg" width="100%" alt="On GitHub: 2,446 contributions in the last year, a 23-day current streak, since 8 Dec, longest streak 23 days, 2,446 contributions since 2026, 30 public repos, 4 stars earned, 583 downloads of my releases."></picture>
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github-light.svg"><img src="assets/github-dark.svg" width="100%" alt="On GitHub: 2,476 contributions in the last year, a 25-day current streak, since 8 Dec, longest streak 25 days, 2,476 contributions since 2026, 31 public repos, 4 stars earned, 583 downloads of my releases."></picture>
 
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-6m-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-6m-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-6m-light.svg"><img src="assets/graph-6m-dark.svg" width="100%" alt="1,210 contributions in the last 6 months"></picture>
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-6m-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-6m-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-6m-light.svg"><img src="assets/graph-6m-dark.svg" width="100%" alt="1,240 contributions in the last 6 months"></picture>
 
-<details><summary>Last 12 months: 2,446 contributions</summary>
+<details><summary>Last 12 months: 2,476 contributions</summary>
 
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-12m-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-12m-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-12m-light.svg"><img src="assets/graph-12m-dark.svg" width="100%" alt="2,446 contributions in the last 12 months"></picture>
-
-</details>
-
-<details><summary>2026: 2,446 contributions</summary>
-
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-2026-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-2026-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-2026-light.svg"><img src="assets/graph-2026-dark.svg" width="100%" alt="2,446 contributions in 2026"></picture>
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-12m-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-12m-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-12m-light.svg"><img src="assets/graph-12m-dark.svg" width="100%" alt="2,476 contributions in the last 12 months"></picture>
 
 </details>
 
-<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/line-30d-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/line-30d-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/line-30d-light.svg"><img src="assets/line-30d-dark.svg" width="100%" alt="466 contributions in the last 30 days"></picture>
+<details><summary>2027: 29 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-2027-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-2027-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-2027-light.svg"><img src="assets/graph-2027-dark.svg" width="100%" alt="29 contributions in 2027"></picture>
+
+</details>
+
+<details><summary>2026: 2,447 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/graph-2026-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/graph-2026-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/graph-2026-light.svg"><img src="assets/graph-2026-dark.svg" width="100%" alt="2,447 contributions in 2026"></picture>
+
+</details>
+
+<picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/line-30d-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/line-30d-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/line-30d-light.svg"><img src="assets/line-30d-dark.svg" width="100%" alt="464 contributions in the last 30 days"></picture>
 
 <picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/whoami-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/whoami-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/whoami-light.svg"><img src="assets/whoami-dark.svg" width="100%" alt="whoami: sai shiva sanjeeth paikarao, BTech student, Hyderabad, India. I build AI products and ship them in public. Now: Founder @ Arena AI. Internshala Student Partner · Dec 2026. Teach Board live at teach.arenaai.in."></picture>
 
@@ -60,6 +66,7 @@
 <a href="https://github.com/saishivasanjeethpaikarao-jpg/love-words-flower-reel"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/mini-love-words-flower-reel-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/mini-love-words-flower-reel-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mini-love-words-flower-reel-light.svg"><img src="assets/mini-love-words-flower-reel-dark.svg" width="49%" alt="love-words-flower-reel: The language of love - a cinematic 3D typographic flower (by Arpita Tech AI, deployed copy) HTML."></picture></a>
 <a href="https://github.com/saishivasanjeethpaikarao-jpg/parallax"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/mini-parallax-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/mini-parallax-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mini-parallax-light.svg"><img src="assets/mini-parallax-dark.svg" width="49%" alt="parallax: 88 release downloads TypeScript."></picture></a>
 <a href="https://github.com/saishivasanjeethpaikarao-jpg/PrintSmart-Arena"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/mini-PrintSmart-Arena-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/mini-PrintSmart-Arena-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mini-PrintSmart-Arena-light.svg"><img src="assets/mini-PrintSmart-Arena-dark.svg" width="49%" alt="PrintSmart-Arena: Latest release v1.10.1 · 33 downloads JavaScript."></picture></a>
+<a href="https://github.com/saishivasanjeethpaikarao-jpg/roam"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/mini-roam-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/mini-roam-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mini-roam-light.svg"><img src="assets/mini-roam-dark.svg" width="49%" alt="roam: Roam - fitness your crew actually keeps. A mobile-first app where every finished session moves a shared trail forward. JavaScript."></picture></a>
 <a href="https://github.com/saishivasanjeethpaikarao-jpg/rose-bouquet-reel"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/mini-rose-bouquet-reel-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/mini-rose-bouquet-reel-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mini-rose-bouquet-reel-light.svg"><img src="assets/mini-rose-bouquet-reel-dark.svg" width="49%" alt="rose-bouquet-reel: Rose Bouquet - 36 red roses made of ~460,000 particles (by Arpita Tech AI, deployed copy) HTML."></picture></a>
 <a href="https://github.com/saishivasanjeethpaikarao-jpg/saishivasanjeethpaikarao-jpg"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/mini-saishivasanjeethpaikarao-jpg-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/mini-saishivasanjeethpaikarao-jpg-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mini-saishivasanjeethpaikarao-jpg-light.svg"><img src="assets/mini-saishivasanjeethpaikarao-jpg-dark.svg" width="49%" alt="saishivasanjeethpaikarao-jpg: A public project on GitHub. Python."></picture></a>
 <a href="https://github.com/saishivasanjeethpaikarao-jpg/snapstudy"><picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/mini-snapstudy-phone-light.svg"><source media="(max-width: 600px)" srcset="assets/mini-snapstudy-phone-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/mini-snapstudy-light.svg"><img src="assets/mini-snapstudy-dark.svg" width="49%" alt="snapstudy: Turn a photo/files of a study page into short teaching reels with a quiz and also live explanation , using Gemma 4. JavaScript."></picture></a>
